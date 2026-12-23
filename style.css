@@ -332,6 +332,18 @@ p { color: var(--text-muted); }
   color: #160700; background: var(--grad-fire);
 }
 
+/* Esportkortet: badge, text och länk längst ned */
+.akt-esport { display: flex; flex-direction: column; align-items: flex-start; }
+.akt-esport .panel-icon { display: grid; }
+.akt-esport p { margin-bottom: 22px; }
+.akt-link {
+  margin-top: auto; display: inline-flex; align-items: center; gap: 8px;
+  font-weight: 600; font-size: .95rem; color: var(--blue-light);
+  border-bottom: 1px solid rgba(68, 170, 255, .4); padding-bottom: 2px;
+  transition: color .2s ease, border-color .2s ease, gap .2s ease;
+}
+.akt-link:hover, .akt-link:focus-visible { color: var(--gold); border-color: var(--gold); gap: 12px; }
+
 /* ── Arena ── */
 .arena {
   position: relative; overflow: hidden; min-height: 460px;
@@ -486,5 +498,6 @@ p { color: var(--text-muted); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
+  .panel:hover { transform: none; }
   #canvas { display: none; }
 }
