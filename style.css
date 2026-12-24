@@ -448,8 +448,8 @@ p { color: var(--text-muted); }
   .akt-bento { grid-template-columns: 1fr 1fr; }
 }
 
-/* Menyn blir hamburgare redan här: åtta flikar får inte plats bredvid loggan */
-@media (max-width: 1160px) {
+/* Menyn blir hamburgare redan här: sju flikar får inte plats bredvid loggan */
+@media (max-width: 1024px) {
   .burger { display: block; position: relative; z-index: 60; }
   .nav-links {
     position: fixed; inset: 0; z-index: 55;
