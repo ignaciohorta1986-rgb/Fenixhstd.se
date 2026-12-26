@@ -416,6 +416,14 @@ p { color: var(--text-muted); }
 .join-steps li { display: flex; align-items: center; gap: 12px; padding: 16px 18px; background: rgba(12, 16, 34, .6); border: 1px solid var(--line); text-align: left; font-weight: 600; font-size: .95rem; }
 .step-num { font-family: var(--font-head); font-weight: 900; color: var(--gold); font-size: 1.1rem; }
 .join-mail { position: relative; margin-top: 20px; font-size: .92rem; }
+
+/* Majblomman: stöd till familjer */
+.stod { max-width: 860px; margin: 32px auto 0; }
+.stod h3 { margin: 16px 0 10px; }
+.stod ul { margin: 18px 0; padding-left: 20px; color: var(--text-muted); }
+.stod li + li { margin-top: 8px; }
+.stod-lank { margin-bottom: 14px; }
+.stod-lank a { font-weight: 600; }
 .social-links { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .social-link { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; color: var(--text); border: 1px solid var(--line-strong); border-radius: 999px; font-weight: 600; font-size: .9rem; transition: border-color .2s ease, color .2s ease; }
 .social-link svg { width: 18px; height: 18px; }
