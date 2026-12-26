@@ -396,7 +396,7 @@ p { color: var(--text-muted); }
 /* ── Sponsor ── */
 .sponsor { display: grid; grid-template-columns: 220px 1fr; gap: 36px; align-items: center; }
 .sponsor-logo img { width: 100%; height: auto; border-radius: 28px; box-shadow: 0 0 40px rgba(255, 214, 10, .15); }
-.sponsor-body h3 { font-size: 1.4rem; }
+.sponsor-body h4 { margin-bottom: 10px; color: var(--text); font-size: 1.4rem; }
 .sponsor-body p { margin-bottom: 14px; }
 .sponsor-body a { font-weight: 600; }
 .sponsor-cta { margin-top: 26px; text-align: center; }
@@ -418,8 +418,9 @@ p { color: var(--text-muted); }
 .join-mail { position: relative; margin-top: 20px; font-size: .92rem; }
 
 /* Majblomman: stöd till familjer */
-.stod { max-width: 860px; margin: 32px auto 0; }
-.stod h3 { margin: 16px 0 10px; }
+.stod h4, .sponsor-body h4 { font-family: var(--font-head); line-height: 1.15; letter-spacing: .04em; text-transform: uppercase; overflow-wrap: break-word; }
+.sam-rubrik { margin: 36px 0 16px; font-size: 1.1rem; color: var(--text); }
+.stod h4 { margin: 16px 0 10px; font-size: 1.4rem; color: var(--text); }
 .stod ul { margin: 18px 0; padding-left: 20px; color: var(--text-muted); }
 .stod li + li { margin-top: 8px; }
 .stod-lank { margin-bottom: 14px; }
