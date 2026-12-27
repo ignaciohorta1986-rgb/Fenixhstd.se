@@ -145,14 +145,16 @@ p { color: var(--text-muted); }
 #navbar {
   position: fixed; top: 0; left: 0; right: 0; height: var(--nav-h);
   z-index: 50;
-  transition: background .3s ease, border-color .3s ease;
+  transition: border-color .3s ease;
   border-bottom: 1px solid transparent;
 }
-#navbar.scrolled {
+#navbar.scrolled { border-bottom-color: var(--line); }
+/* Suddigheten ligger på ::before: på #navbar låser den mobilmenyn till radens höjd */
+#navbar.scrolled::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
   background: rgba(12, 16, 34, 0.82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border-bottom-color: var(--line);
 }
 .nav-inner {
   max-width: var(--container); height: 100%; margin: 0 auto; padding: 0 24px;
@@ -474,8 +476,7 @@ p { color: var(--text-muted); }
   .nav-links {
     position: fixed; inset: 0; z-index: 55;
     flex-direction: column; justify-content: center; gap: 28px;
-    background: rgba(12, 16, 34, .97);
-    backdrop-filter: blur(10px);
+    background: var(--bg);
     transform: translateX(100%); transition: transform .3s ease; visibility: hidden;
   }
   .nav-links.open { transform: none; visibility: visible; }
